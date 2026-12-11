@@ -1,4 +1,4 @@
-# 🤖 Discord Bot
+# 🤖 Logs Bot Cleaner
 
 A Discord bot developed in Python using `discord.py`.
 
